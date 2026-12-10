@@ -41,7 +41,7 @@ myst_heading_anchors = 3
 master_doc = "index"
 
 # General information about the project.
-project = 'ScyllaDB Cloud Getting Started Documentation'
+project = 'ScyllaDB Cloud Getting Started'
 copyright = str(date.today().year) + ', ScyllaDB. All rights reserved.'
 author = u'Scylla Project Contributors'
 
