@@ -41,7 +41,7 @@ myst_heading_anchors = 3
 master_doc = "index"
 
 # General information about the project.
-project = 'ScyllaDB Cloud Getting Started Documentation'
+project = 'ScyllaDB Cloud Getting Started'
 copyright = str(date.today().year) + ', ScyllaDB. All rights reserved.'
 author = u'Scylla Project Contributors'
 
@@ -102,6 +102,9 @@ html_context = {'html_baseurl': html_baseurl}
 # A list of paths that contain custom static files. 
 # They are copied to the output’s _static directory.
 html_static_path = ["_static"]
+
+# These paths are relative to html_static_path
+html_css_files = ["css/custom.css"]
 
 # -- Options for not found extension
 
